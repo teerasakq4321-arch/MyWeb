@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Layout</title>
+<style>
+    * {
+        box-sizing: border-box;
+    }
+    header {
+        background-color: oklch(59.165% 0.23815 28.797);
+        background-color: #666;
+        padding: 30px;
+        text-align: center;
+        font-size: 35px;
+        color: white;;
+    }
+    article {
+        float: left;
+        width: 70%;
+        height: 300px; 
+        padding: 20px;
+       background-color: oklch(81.305% 0.27069 142.9)
+       
+    }
+    nav {
+        float: left;
+        width: 30%;
+        height: 300px; 
+        padding: 20px;
+        background-color: oklch(58.418% 0.19292 255.939);
+    }
+    nav ul {
+        list-style-type: circle;
+        padding: 0;
+    }
+    section:after {
+        content: "";
+        display: table;
+        clear: both;
+    }
+    a {
+        text-decoration: none;
+        color: rgb(195, 23, 23);
+    }
+    footer {
+        padding: 20px;
+        background-color: oklch(61.445% 0.2477 355.309);
+    }
+    @media screen and (max-width: 600px) {
+        nav, article {
+            width: 100%;
+            height: auto;
+        }
+    }
+</style>
+</head>
+<body>
+    <header> HEADER</header>
+    <section> 
+        <nav> 
+           <ul>
+            <li><a href="https://kmutnb.ac.th/">KMUTNB</a></li>
+            <li><a href="https://www.fitm.kmutnb.ac.th/">FITM</a></li>
+            <li><a href="https://web.facebook.com/teerasak.kiw.osaka">FACEBOOK</a></li>
+           </ul>
+        </nav>
+        <article> 
+        
+        <table border="1">
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+        </table>
+           <img src="1.jpg" alt="">
+            
+        </article>
+    </section>
+
+    <footer> FOOTER</footer>
+</body>
+</html>
